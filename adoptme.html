@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adoption Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="adopt-body">
+  <main class="page adopt-page">
+    <section class="panel">
+      <p class="eyebrow">Adoption request</p>
+      <h1>Adoption Form</h1>
+      <p class="intro">กรอกข้อมูลของคุณและสภาพแวดล้อมในการเลี้ยง เพื่อแจ้งความสนใจในการรับอุปการะน้องหมาที่คุณชื่นชอบ</p>
+      <div class="process-strip" aria-label="What happens next">
+        <div class="process-item">
+          <strong>เลือกข้อมูลให้ครบ</strong>
+          <span>ทีมงานจะใช้ข้อมูลนี้ประเมินความเหมาะสมเบื้องต้น</span>
+        </div>
+        <div class="process-item">
+          <strong>ตอบสั้น กระชับ</strong>
+          <span>ฟอร์มนี้เน้นเฉพาะข้อมูลสำคัญเพื่อให้ติดต่อกลับได้เร็ว</span>
+        </div>
+      </div>
+
+      <form id="adoption-form">
+        <fieldset>
+          <legend>ข้อมูลผู้สนใจ</legend>
+          <div class="grid">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" required>
+            </div>
+            <div class="full">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Environment การเลี้ยง</legend>
+          <div class="grid">
+            <div class="full">
+              <label for="address">Address</label>
+              <textarea id="address" name="address" required></textarea>
+            </div>
+
+            <div class="field">
+              <label for="housing">ประเภทที่พัก</label>
+              <select id="housing" name="housing" required>
+                <option value="">-- กรุณาเลือก --</option>
+                <option value="garden-house">บ้านสวน</option>
+                <option value="single-house">บ้านเดี่ยว</option>
+                <option value="townhome">บ้านทาวน์โฮม</option>
+                <option value="condo-dorm">คอนโดมิเนียม / หอพัก</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>สถานที่เลี้ยง</label>
+              <div class="choice-group">
+                <label class="choice" for="indoor">
+                  <input id="indoor" name="raising_place" type="radio" value="indoor" required>
+                  เลี้ยงในบ้าน
+                </label>
+                <label class="choice" for="outdoor">
+                  <input id="outdoor" name="raising_place" type="radio" value="outdoor" required>
+                  เลี้ยงนอกบ้าน
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="pets">จำนวนสัตว์เลี้ยงปัจจุบัน</label>
+              <input id="pets" name="pets" type="number" min="0" step="1" required>
+            </div>
+
+            <div class="full">
+              <label class="consent" for="consent">
+                <input id="consent" name="consent" type="checkbox" required>
+                <span>การส่งแบบฟอร์มนี้เป็นการแจ้งความสนใจ โดยไม่รับรองการได้รับอุปการะสุนัข</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <a class="back-link" href="index.html">Back to Dog Adoption Page</a>
+          <button type="submit">Submit Form</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <div>Student ID: 6833270521</div>
+      <div>Full Name: Siravid Thongsoook</div>
+    </footer>
+  </main>
+</body>
+</html>
